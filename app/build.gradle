@@ -1,0 +1,73 @@
+plugins {
+    id 'com.android.application'
+    id 'com.google.gms.google-services'
+}
+
+android {
+    namespace 'com.arif.calicicarecat'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.arif.calicicarecat"
+        minSdk 29
+        targetSdk 35
+        versionCode 2
+        versionName "2.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildFeatures {
+        mlModelBinding true
+    }
+}
+
+dependencies {
+
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+
+    implementation 'com.hbb20:ccp:2.5.0'
+    implementation 'com.google.firebase:firebase-firestore:25.0.0'
+    implementation 'com.firebaseui:firebase-ui-firestore:8.0.2'
+
+    implementation("com.intuit.sdp:sdp-android:1.1.1")
+    implementation("com.intuit.ssp:ssp-android:1.1.1")
+
+    // https://mvnrepository.com/artifact/net.sourceforge.jtransforms/jtransforms
+    implementation 'net.sourceforge.jtransforms:jtransforms:2.4.0'
+
+
+//    Auth
+    implementation(platform("com.google.firebase:firebase-bom:33.1.1"))
+    implementation("com.google.firebase:firebase-auth")
+
+    implementation 'com.github.dhaval2404:imagepicker:2.1'
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+    implementation 'com.google.firebase:firebase-storage:21.0.0'
+    implementation 'com.google.firebase:firebase-messaging:24.0.0'
+    // LiteRT (penerus TensorFlow Lite): library native-nya 16 KB-aligned untuk Android 15+.
+    implementation 'com.google.ai.edge.litert:litert:1.4.2'
+    implementation 'com.google.ai.edge.litert:litert-support:1.4.2'
+    implementation 'com.google.ai.edge.litert:litert-metadata:1.4.2'
+    // Klasifikasi suara: MediaPipe Tasks (pengganti TFLite Task Library Audio yang tidak lagi dirawat).
+    implementation("com.google.mediapipe:tasks-audio:1.5.0")
+    implementation 'androidx.activity:activity:1.9.1'
+
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.0'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.6.0'
+}

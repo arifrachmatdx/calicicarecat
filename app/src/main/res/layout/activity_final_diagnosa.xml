@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".FinalDiagnosaActivity">
+
+    <TextView
+        android:id="@+id/diagnosisMicrophone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:layout_marginTop="@dimen/_80sdp"
+        android:gravity="center"
+        android:text="Diagnosis memakai Microphone"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="@dimen/_20ssp" />
+
+    <TextView
+        android:id="@+id/persenMicrophone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/diagnosisMicrophone"
+        android:gravity="center"
+        android:padding="12dp"
+        android:text=""
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="@dimen/_16ssp" />
+
+    <TextView
+        android:id="@+id/diagnosisGambar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:gravity="center"
+        android:layout_below="@+id/persenMicrophone"
+        android:text="Diagnosis memakai Gambar"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="@dimen/_20ssp" />
+
+    <TextView
+        android:id="@+id/persenGambar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/diagnosisGambar"
+        android:gravity="center"
+        android:padding="12dp"
+        android:text=""
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="@dimen/_16ssp" />
+
+    <TextView
+        android:id="@+id/diagnosisTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:gravity="center"
+        android:layout_below="@+id/persenGambar"
+        android:text="Hasil Diagnosa"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="@dimen/_20ssp" />
+
+    <TextView
+        android:id="@+id/persenTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/diagnosisTotal"
+        android:gravity="center"
+        android:padding="12dp"
+        android:text=""
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="@dimen/_16ssp" />
+
+
+    <Button
+        android:id="@+id/btnSimpanData"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/btnKonsultasiDokter"
+        android:layout_marginStart="@dimen/_20sdp"
+        android:layout_marginEnd="@dimen/_20sdp"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:text="Simpan Hasil Diagnosa"
+        android:textAllCaps="false"
+        android:textSize="@dimen/_18ssp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnKonsultasiDokter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="@dimen/_20sdp"
+        android:layout_marginEnd="@dimen/_20sdp"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:text="Konsultasi Dokter"
+        android:textAllCaps="false"
+        android:textSize="@dimen/_18ssp"
+        android:textStyle="bold" />
+
+</RelativeLayout>

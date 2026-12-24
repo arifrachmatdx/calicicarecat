@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_dark">#FFD60A</color>
+    <color name="my_secondary">#2E2A1A</color>
+    <color name="off_white">#15130C</color>
+    <color name="light_gray">#8A8268</color>
+    <color name="field_bg">#201D14</color>
+    <color name="field_stroke">#3A3627</color>
+    <color name="chat_color_sender">#2B2820</color>
+    <color name="btn_danger">#FFB4AB</color>
+</resources>

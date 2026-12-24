@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/my_primary"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/title_toolbar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="10dp"
+            android:layout_toRightOf="@id/back_btn"
+            android:text="Diagnosis Suara"
+            android:textColor="@color/on_brand"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/back_btn"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/icon_back"
+            app:tint="@color/on_brand" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_below="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/_10sdp">
+
+        <com.arif.calicicarecat.audio.WaveformView
+            android:id="@+id/waveformView"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/edit_text_rounded_corner" />
+
+
+        <TextView
+            android:id="@+id/textViewTimer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/waveformView"
+            android:layout_centerHorizontal="true"
+            android:text="00:00"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="@dimen/_45ssp" />
+
+        <TextView
+            android:id="@+id/title_diagnose_algorithm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textViewTimer"
+            android:gravity="center"
+            android:text="Hasil Memakai Algoritma :"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="@dimen/_18ssp" />
+
+        <TextView
+            android:id="@+id/textViewAlgorithmOutput"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/title_diagnose_algorithm"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:text="Hasil Algoritma"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="@dimen/_14ssp" />
+
+        <TextView
+            android:id="@+id/textViewAlgorithmOutputDefinition"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textViewAlgorithmOutput"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:text=""
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="@dimen/_14ssp" />
+
+
+        <TextView
+            android:id="@+id/title_diagnose"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textViewAlgorithmOutputDefinition"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:gravity="center"
+            android:text="Status Memakai TFLite :"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="@dimen/_18ssp" />
+
+        <TextView
+            android:id="@+id/textViewOutput"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/title_diagnose"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:text="Hasil"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="@dimen/_14ssp" />
+
+
+        <Button
+            android:id="@+id/buttonStartRecording"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/buttonLanjutDiagnosa"
+            android:layout_alignParentStart="true"
+            android:layout_margin="@dimen/_2sdp"
+            android:text="Mulai Merekam" />
+
+        <Button
+            android:id="@+id/buttonStopRecording"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/buttonLanjutDiagnosa"
+            android:layout_alignParentEnd="true"
+            android:layout_margin="@dimen/_2sdp"
+            android:enabled="false"
+            android:text="Berhenti Merekam" />
+
+        <Button
+            android:id="@+id/buttonLanjutDiagnosa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_margin="@dimen/_5sdp"
+            android:text="Lanjutkan Diagnosa" />
+    </RelativeLayout>
+
+</RelativeLayout>

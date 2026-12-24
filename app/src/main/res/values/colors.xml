@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet Material 3 bernuansa kuning hangat (merek CaliciCareCat). Mode gelap: values-night/colors.xml -->
+    <color name="my_primary">#FFD60A</color>
+    <color name="on_brand">#2B2400</color>
+    <color name="brand_dark">#7A6100</color>
+    <color name="my_secondary">#FFF4C7</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="off_white">#FFFBF2</color>
+    <color name="light_gray">#E9E3CF</color>
+    <color name="field_bg">#FFFFFF</color>
+    <color name="field_stroke">#E6DFC8</color>
+
+    <!-- Gelembung chat: kiri (lawan bicara) netral, kanan (saya) kuning merek -->
+    <color name="chat_color_sender">#F1ECDD</color>
+    <color name="chat_color_receiver">#FFD60A</color>
+    <color name="btn_danger">#BA1A1A</color>
+</resources>
